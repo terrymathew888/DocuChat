@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-ollama
+langchain-community
+chromadb
+pypdf
+python-multipart
+python-dotenv
+tiktoken
